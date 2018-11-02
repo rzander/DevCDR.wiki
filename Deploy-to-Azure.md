@@ -7,7 +7,8 @@
 * Azure AD App registration 
 
 ## Step1 Deploy to Azure
-To deploy DevCDR from the GitHub repository to you Azure Subscription, just clikc the folloing button:
+To deploy DevCDR from the GitHub repository to you Azure Subscription, just click the following button:
+
 <a href="https://azuredeploy.net/?repository=https://github.com/rzander/devcdr/tree/ServerCore21" target="_blank">
     <img src="http://azuredeploy.net/deploybutton.png"/>
 </a>
