@@ -47,5 +47,5 @@ In Azure Active Directory **Enterprise Application**, open the generated applica
 Back in the Web Application, open **Application settings** and you will see some Variables. Click on "Show Values" to get the Values of the Variables.
 You can delete (or rename the value) **ASPNETCORE_ENVIRONMENT** as this Variable prevents authentication.
 Paste your ApplicationID from the previous step in the Value of the Variable **AzureAD__ClientId** and change **AzureAD__Domain** with your Azure AD Domain Name
-![](https://github.com/rzander/DevCDR/blob/master/Wiki/DevCDRApp3.png)
+![](https://github.com/rzander/DevCDR/blob/master/Wiki/DevCDRApp4.png)
 
