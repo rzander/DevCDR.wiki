@@ -49,3 +49,9 @@ You can delete (or rename the value) **ASPNETCORE_ENVIRONMENT** as this Variable
 Paste your ApplicationID from the previous step in the Value of the Variable **AzureAD__ClientId** and change **AzureAD__Domain** with your Azure AD Domain Name
 ![](https://github.com/rzander/DevCDR/blob/master/Wiki/DevCDRApp4.png)
 
+
+***
+
+## Done
+If you open the DeviceCommander Frontend, you have to logon with your AzureAD Account(s) to get access to the Devices Page.
+>Note: Do not enable Authentication on the Web App itself as the DevCDR Agents will no longer be able to communicate with the Server.
