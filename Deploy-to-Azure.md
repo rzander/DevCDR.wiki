@@ -1,4 +1,4 @@
-# Deploy to Azure
+# Deploy latest DevCDR Server to Azure
 
 ## Requirements
 * Azure "Web App" F1 (Free) or higher (app will be created during deployment)
