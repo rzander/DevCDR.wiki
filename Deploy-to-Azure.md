@@ -1,10 +1,8 @@
 # Deploy to Azure
 
 ## Requirements
-* Microsoft Azure Subscription
 * Azure "Web App" F1 (Free) or higher (app will be created during deployment)
-* Azure AD
-* Azure AD App registration 
+* Azure AD (Free or higher)
 
 ## Step1 Deploy to Azure
 To deploy DevCDR from the GitHub repository to you Azure Subscription, just click the following button:
