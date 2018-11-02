@@ -28,7 +28,7 @@ Done, you have now an own instance of DeviceCommander.
 ## Step2 Azure AD Authentication
 Initially, DevCDR does not require authentication as the Environment Variable **ASPNETCORE_ENVIRONMENT** is set to **Development**
 
-As a first step, you have to copy the Application URL:
+As a first step, you have to copy the Application URL as we need this URL in the next step:
 ![](https://github.com/rzander/DevCDR/blob/master/Wiki/DevCDRApp1.png)
 
 ### Create Azure AD App registration
@@ -38,9 +38,16 @@ In Azure Active Directory create a new application registration:
 
 The Sign-on URL must be set to the copied Application URL followed by **/signin-oid**
 
+Copy the ApplicationID from the new Application as we Need the ID later...
+![](https://github.com/rzander/DevCDR/blob/master/Wiki/DevCDRApp3.png)
+
 ### Authorize Users
 In Azure Active Directory Enterprise Application, open the generated application and assign users (or if you have premium Azure AD also Groups) to the Application. These Users will be able to logon on the DeviceCommander Portal 
 ![](https://github.com/rzander/DevCDR/blob/master/Wiki/DevCDRApp2.png)
 
-
+### Enable Authentication
+Back in the Web Application, open **Application settings** and you will see some Variables. Click on "Show Values" to get the Values of the Variables.
+You can delete (or rename the value) **ASPNETCORE_ENVIRONMENT** as this Variable prevents authentication.
+Paste your ApplicationID from the previous step in the Value of the Variable **AzureAD__ClientId** and change **AzureAD__Domain** with your Azure AD Domain Name
+![](https://github.com/rzander/DevCDR/blob/master/Wiki/DevCDRApp3.png)
 
