@@ -1,0 +1,45 @@
+# Deploy to Azure
+
+## Requirements
+* Microsoft Azure Subscription
+* Azure "Web App" F1 (Free) or higher (app will be created during deployment)
+* Azure AD
+* Azure AD App registration 
+
+## Step1 Deploy to Azure
+To deploy DevCDR from the GitHub repository to you Azure Subscription, just clikc the folloing button:
+<a href="https://azuredeploy.net/?repository=https://github.com/rzander/devcdr/tree/ServerCore21" target="_blank">
+    <img src="http://azuredeploy.net/deploybutton.png"/>
+</a>
+
+A Web Site will pop up where you have to enter the **Site Name**, **Service Plan** etc.
+![](https://github.com/rzander/DevCDR/blob/master/Wiki/DeployWiz1.png)
+
+> Note: Sku F1 = Free, all other sku will generate Costs !!!
+
+After a verifcation, you are ready to deploy DevCDR
+![](https://github.com/rzander/DevCDR/blob/master/Wiki/DeployWiz2.png)
+
+it will generate the deployment based on the latest source from [https://github.com/rzander/DevCDR/tree/ServerCore21](https://github.com/rzander/DevCDR/tree/ServerCore21). This step may take a few minutes...
+![](https://github.com/rzander/DevCDR/blob/master/Wiki/DeployWiz3.png)
+Done, you have now an own instance of DeviceCommander.
+
+## Step2 Azure AD Authentication
+Initially, DevCDR does not require authentication as the Environment Variable **ASPNETCORE_ENVIRONMENT** is set to **Development**
+
+As a first step, you have to copy the Application URL:
+![](https://github.com/rzander/DevCDR/blob/master/Wiki/DevCDRApp1.png)
+
+### Create Azure AD App registration
+The Device Commander Web-Frontent will use an Azure AD App to authorize Azure AD Users.
+In Azure Active Directory create a new application registration:
+![](https://github.com/rzander/DevCDR/blob/master/Wiki/DevCDRApp2.png)
+
+The Sign-on URL must be set to the copied Application URL followed by **/signin-oid**
+
+### Authorize Users
+In Azure Active Directory Enterprise Application, open the generated application and assign users (or if you have premium Azure AD also Groups) to the Application. These Users will be able to logon on the DeviceCommander Portal 
+![](https://github.com/rzander/DevCDR/blob/master/Wiki/DevCDRApp2.png)
+
+
+
