@@ -40,7 +40,7 @@ Copy the ApplicationID from the new Application as we Need the ID later...
 ![](https://github.com/rzander/DevCDR/blob/master/Wiki/DevCDRApp3.png)
 
 ### Authorize Users
-In Azure Active Directory Enterprise Application, open the generated application and assign users (or if you have premium Azure AD also Groups) to the Application. These Users will be able to logon on the DeviceCommander Portal 
+In Azure Active Directory **Enterprise Application**, open the generated application and assign users (or if you have premium Azure AD also Groups) to the Application. These Users will be able to logon on the DeviceCommander Portal.
 ![](https://github.com/rzander/DevCDR/blob/master/Wiki/DevCDRApp5.png)
 
 ### Enable Authentication
