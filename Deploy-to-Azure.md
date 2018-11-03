@@ -36,7 +36,7 @@ In Azure Active Directory create a new application registration:
 
 The Sign-on URL must be set to the copied Application URL followed by **/signin-oid**
 
-Copy the ApplicationID from the new Application as we Need the ID later...
+Copy the ApplicationID from the new Application as we need the ID later...
 ![](https://github.com/rzander/DevCDR/blob/master/Wiki/DevCDRApp3.png)
 
 ### Authorize Users
