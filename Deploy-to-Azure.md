@@ -5,7 +5,7 @@
 * Azure AD (Free or higher)
 
 ## Step1 Deploy to Azure
-To deploy DevCDR from the GitHub repository to you Azure Subscription, just click the following button:
+To deploy DevCDR from the GitHub repository to your Azure Subscription, just click the following button:
 
 <a href="https://azuredeploy.net/?repository=https://github.com/rzander/devcdr/tree/ServerCore21" target="_blank">
     <img src="http://azuredeploy.net/deploybutton.png"/>
