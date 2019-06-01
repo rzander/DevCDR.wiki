@@ -23,7 +23,18 @@ Host (useful for support):
 * run DevCDR Agent   
 ```dotnet DevCDR_Agent_Core21.dll```
 
-# Run DevCDR as deamon
+# Set EndPoint
+Edit appsettings.json to define the DevCDRURL:
+```
+{
+  "settings": {
+    "DevCDRURL": "https://devcdrcore.azurewebsites.net/chat",
+    "Groups": "Linux"
+  }
+}
+```
+
+# Run DevCDR as daemon
 create a file `/etc/systemd/system/devcdr.service` with the following content:
 > Note: WorkingDirectory and ExecStart may be different in your environment
 ```
