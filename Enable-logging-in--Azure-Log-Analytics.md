@@ -5,7 +5,7 @@ Some of the internal PowerShell Scripts are able to create Log-Entries in Azure 
 
 # Activate Log-Analytics
 ## Installation
-Install the "WritaAnalyticsLog" PowerShell Module from the PowerShell gallery:
+Install the "WriteAnalyticsLog" PowerShell Module from the PowerShell gallery on every client:
 ```
 Install-Module -Name WriteAnalyticsLog -Force
 ```
@@ -15,7 +15,7 @@ To store your connection information on the client use "Set-LogAnalytics" Cmdlet
 ```
 Set-LogAnalytics -WorkspaceID <string> -SharedKey <string> -LogType <string>
 ```
-> Note: You have to run the Set-LogAnalytics command with your details on every Client
+> Note: You have to run the Set-LogAnalytics command with your details on every client
 
 ## Verify
 Each Client will encrypt the connection information and store it in registry:
