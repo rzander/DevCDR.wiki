@@ -1,9 +1,17 @@
-Some of the internal PowerShell Scripts are able to create Log-Entries in Azure Log Analytics.
+DevCDR can write Logs to Azure Log Analytics. This is an optional feature and you have to do the following steps to enable it:
 
 # Requirements
-* Azure Log Analytics Workspace (Free is able to hold Log-Entries for 7 Days)
+* Azure Log Analytics Workspace (Free is able to hold Log-Entries for 7 days)
 
-# Activate Log-Analytics
+# Activate Log-Analytics on DevCDR instance
+In the Azure App Service for DevCDR, select Configuration and add two new Application Settings:
+* **Log-WorkspaceID** : [_your WorkspaceID from Log Analytics_]
+* **Log-SharedKey** : [_your SharedKey from Log Analytics_]
+
+you have to restart the app service to start logging to Log-Analytic.
+> Note: it may take a moment until you see the log entries
+
+# Activate Log-Analytics on Clients
 ## Installation
 Install the "WriteAnalyticsLog" PowerShell Module from the PowerShell gallery on every client:
 ```
