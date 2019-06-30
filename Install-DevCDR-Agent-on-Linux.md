@@ -17,7 +17,7 @@ Host (useful for support):
   Microsoft.NETCore.App 2.2.5 [/usr/share/dotnet/shared/Microsoft.NETCore.App]
 ```
 * Download DevCDR Agent Core 2:   
-```wget https://github.com/rzander/DevCDR/releases/download/AgentCore2_1.0.0.0/devcdr_core2.tar```
+```wget https://github.com/rzander/DevCDR/releases/download/AgentCore2_1.0.0.2/devcdr_core2.tar```
 * extract archive   
 ```tar -xvf devcdr_core2.tar```
 * run DevCDR Agent   
