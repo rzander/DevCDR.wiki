@@ -3,6 +3,7 @@ If you have deployed DevCDR by using https://github.com/rzander/DevCDR/wiki/Depl
 2. go to "Deployment Center"
 3. Click on "Sync" to get the latest Version
 ![Sync](https://github.com/rzander/DevCDR/blob/master/Wiki/DevCDRUpdate.png)
+4. wait until the update is done.
 
 Once the Server is updates, the Agent will update automatically triggered by the hourly compliance check.
 
