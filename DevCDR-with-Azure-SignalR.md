@@ -12,6 +12,8 @@ Just open: https://github.com/rzander/DevCDR/tree/ServerCore_AzureSignalR and cl
     <img src="http://azuredeploy.net/deploybutton.png"/>
 </a>
 
-# Configure
-In the Azure App Service, go to Configuration and update the Azure:SignalR:ConnectionString with your Connection-String for your Azure SignlaR Service:
 
+# Configure
+In the Azure App Service, go to Configuration and update the Azure:SignalR:ConnectionString with your Connection-String for your Azure SignalR Service:
+
+![setting](https://github.com/rzander/DevCDR/blob/master/Wiki/azuresignalr.png)
