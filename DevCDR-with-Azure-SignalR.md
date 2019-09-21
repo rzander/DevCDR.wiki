@@ -1,4 +1,4 @@
-DevCDR can use Azure SignalR instead of hosting an own SignalR Hub (https://docs.microsoft.com/en-us/azure/azure-signalr/signalr-overview). This allows to scale out and increase the max. amount of concurrent devices in DevCDR.
+DevCDR can use Azure SignalR Service instead of hosting an own SignalR Hub (https://docs.microsoft.com/en-us/azure/azure-signalr/signalr-overview). This allows to scale out and increase the max. amount of concurrent devices in DevCDR.
 ![azuresignalr](https://docs.microsoft.com/en-us/azure/azure-signalr/media/signalr-overview/managed-signalr-service.png)
 
 >Note: An Azure SignalR Service Unit (Includes 1'000 concurrent connections per unit and 1'000'000 messages per unit/day) costs ~50$/Month. A max of 100 units can be configured.
