@@ -1,0 +1,17 @@
+DevCDR can use Azure SignalR instead of hosting an own SignalR Hub (https://docs.microsoft.com/en-us/azure/azure-signalr/signalr-overview). This allows to scale out an increase the max. ammount of concurrent devices in DevCDR.
+![azuresignalr](https://docs.microsoft.com/en-us/azure/azure-signalr/media/signalr-overview/managed-signalr-service.png)
+
+>Note: An Azure SignalR Service Unit (Includes 1'000 concurrent connections per unit and 1'000'000 messages per unit/day) costs ~50$/Month. A max of 100Units can be configured.
+
+# Setup
+You have to deploy a customized version from Branch [ServerCore_AzureSignalR](https://github.com/rzander/DevCDR/tree/ServerCore_AzureSignalR). 
+
+Just open: https://github.com/rzander/DevCDR/tree/ServerCore_AzureSignalR and click on
+
+<a href="https://azuredeploy.net/?repository=https://github.com/rzander/DevCDR/tree/ServerCore_AzureSignalR" target="_blank">
+    <img src="http://azuredeploy.net/deploybutton.png"/>
+</a>
+
+# Configure
+In the Azure App Service, go to Configuration and update the Azure:SignalR:ConnectionString with your Connection-String for your Azure SignlaR Service:
+
