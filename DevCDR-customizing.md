@@ -1,19 +1,28 @@
 # DevCDR Server
 ## Instance Name and Title
-INSTANCETITLE "Default Environment"
-INSTANCENAME "Default"
+Application settings
+* INSTANCETITLE = "Default Environment"
+* INSTANCENAME = "Default"
 
 ## Hostname filtering
-ComputernameRegex (.*?)
+* ComputernameRegex = (.*?)
 
 ## Inventory
-ScriptInventory inventory.ps1
+* ScriptInventory = inventory.ps1
 
 ## Compliance check
-ScriptCompliance compliance_default.ps1
+* ScriptCompliance = compliance_default.ps1
 
 ## Context Menu
-plugin_ContextMenu.cshtml
+wwwroot\plugin_ContextMenu.cshtml
+
+## Logging
+* Log-SharedKey = 
+* Log-WorkspaceID =
+
+## Reporting
+* REPORTUSER =
+* REPORTPASSWORD =
 
 # DevCDR Agent
 ## Fallback URL
