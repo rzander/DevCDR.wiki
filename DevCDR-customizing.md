@@ -22,8 +22,11 @@ Application settings:
 > **Note:** It's highly recommended to sign these PowerShell scripts.
 
 ## Compliance check
+Every DevCDR Agents is running a PowerShell script at a schedule (default every 30min). This script is hosted on the server in **wwwroot\jaindb\compliance_default.ps1**. If you want to have a customized version, do not change this file, create a new File and set the FileName in the *ScriptCompliance* variable.
+
 Application settings:
 * ScriptCompliance = compliance_default.ps1
+> **Note:** It's highly recommended to sign these PowerShell scripts.
 
 ## Context Menu
 additional File:
