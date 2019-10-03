@@ -15,6 +15,7 @@ Application settings:
 Hostname filtering allows to specify a Rule (Regex) on Computernames so that only valid names will be able to send inventory and run compliance checks.
 Application settings:
 * ComputernameRegex = (.*?)
+> Note: This is not a security feature. The goal is reduce inventory from clients that will chnage the name (e.g. during setup)
 
 ## Inventory
 Inventory will be collected by running a PowerShell script hosted on the Server. You can change the name of the PowerShell file that is triggerred by the Agents. The PowerShell File must be copied into the same path as the default *inventory.ps1* (**wwwroot\jaindb**). Do not replace or modify *inventory.ps1* as this file will be replaced with the next server update.
