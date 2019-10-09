@@ -44,6 +44,9 @@ Application settings:
 * REPORTUSER =
 * REPORTPASSWORD =
 
+## IP Location lookup
+* IP2LocationURL = { IPLocationLookup WebService }
+
 # DevCDR Agent
 ## Fallback URL
 ## Inventory interval
