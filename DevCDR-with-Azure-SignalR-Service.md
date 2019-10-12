@@ -4,11 +4,14 @@ DevCDR can use Azure SignalR Service instead of hosting an own SignalR Hub (http
 >Note: An Azure SignalR Service Unit (Includes 1'000 concurrent connections per unit and 1'000'000 messages per unit/day) costs ~50$/Month. A max of 100 units can be configured.
 
 # Setup
-You have to deploy a customized version from Branch [ServerCore_AzureSignalR](https://github.com/rzander/DevCDR/tree/ServerCore_AzureSignalR). 
 
-Just open: https://github.com/rzander/DevCDR/tree/ServerCore_AzureSignalR and click on
+**NEW:** Since Version 2.0.0.29, you can use the "normal" Branch ServerCore21 tougether with Azure SignalR Service. There is no need to install a special version. Just follow the configuration in [Configure](https://github.com/rzander/DevCDR/wiki/DevCDR-with-Azure-SignalR-Service/_edit#configure)
 
-<a href="https://azuredeploy.net/?repository=https://github.com/rzander/DevCDR/tree/ServerCore_AzureSignalR" target="_blank">
+~~You have to deploy a customized version from Branch [ServerCore_AzureSignalR](https://github.com/rzander/DevCDR/tree/ServerCore_AzureSignalR).~~ 
+
+~~Just open: https://github.com/rzander/DevCDR/tree/ServerCore_AzureSignalR and click on~~
+
+<a href="https://azuredeploy.net/?repository=https://github.com/rzander/DevCDR/tree/ServerCore21" target="_blank">
     <img src="http://azuredeploy.net/deploybutton.png"/>
 </a>
 
