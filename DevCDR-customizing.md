@@ -5,7 +5,6 @@ When customizing the Server, it's important that all modifications will survive 
 
 ## Instance Name and Title
 You can customize the Instance Title and Name. 
-> **Note:** Instance Title and Name will be visible without authentication. 
 
 Application settings:
 * INSTANCETITLE = "Default Environment"
