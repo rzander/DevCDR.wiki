@@ -46,6 +46,10 @@ Application settings:
 ## IP Location lookup
 * IP2LocationURL = { IPLocationLookup WebService }
 
+# Azure SignalR Service
+* Azure:SignalR:ConnectionString = 
+* DevCDRUrl = *{ your DevCDRUrl e.g. https://mydevcdr.azurewebsites.net, only in combination with Azure SignalR ! }*
+
 # DevCDR Agent
 ## Fallback URL
 ## Inventory interval
@@ -57,5 +61,3 @@ Application settings:
 ## Inventory forwarder
 ## Storage Providers
 
-# Azure SignalR Service
-* Azure:SignalR:ConnectionString = 
