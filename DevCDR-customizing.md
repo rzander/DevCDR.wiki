@@ -47,6 +47,7 @@ Application settings:
 * IP2LocationURL = { IPLocationLookup WebService }
 
 # Azure SignalR Service
+Only set the following variables if you are using Azure SignalR Service !
 * Azure:SignalR:ConnectionString = 
 * DevCDRUrl = *{ your DevCDRUrl e.g. https://mydevcdr.azurewebsites.net, only in combination with Azure SignalR ! }*
 
