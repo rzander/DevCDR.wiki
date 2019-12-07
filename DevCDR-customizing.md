@@ -51,6 +51,10 @@ Only set the following variables if you are using Azure SignalR Service !
 * Azure:SignalR:ConnectionString = 
 * DevCDRUrl = *{ your DevCDRUrl e.g. https://mydevcdr.azurewebsites.net, only in combination with Azure SignalR ! }*
 
+# Enterprise Functions
+* fnDevCDR = URL to Enterprise REST API
+* CUSTOMERID = Default Customer Key
+
 # DevCDR Agent
 ## Fallback URL
 ## Inventory interval
