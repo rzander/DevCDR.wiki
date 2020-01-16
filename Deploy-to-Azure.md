@@ -39,6 +39,11 @@ The Sign-on URL must be set to the copied Application URL followed by **/signin-
 Copy the ApplicationID from the new Application as we need the ID later...
 ![](https://github.com/rzander/DevCDR/blob/master/Wiki/DevCDRApp3.png)
 
+In the Authentication Settings of the App, enable Implicitoy grant "ID tokens":
+![ID-Token](https://github.com/rzander/DevCDR/blob/master/Wiki/ID-token.png)
+
+Users also reported that they had to enable `"oauth2AllowImplicitFlow": true` in the Manifest File of the Azure Application...
+
 ### Authorize Users
 In Azure Active Directory **Enterprise Application**, open the generated application and assign users (or if you have premium Azure AD also Groups) to the Application. These Users will be able to logon on the Device-Commander Portal.
 ![](https://github.com/rzander/DevCDR/blob/master/Wiki/DevCDRApp5.png)
