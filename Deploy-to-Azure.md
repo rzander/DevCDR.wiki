@@ -48,6 +48,9 @@ Users also reported that they had to enable `"oauth2AllowImplicitFlow": true` in
 In Azure Active Directory **Enterprise Application**, open the generated application and assign users (or if you have premium Azure AD also Groups) to the Application. These Users will be able to logon on the Device-Commander Portal.
 ![](https://github.com/rzander/DevCDR/blob/master/Wiki/DevCDRApp5.png)
 
+verify that a user assignment is required on the users should not see the application:  
+![](https://github.com/rzander/DevCDR/blob/master/Wiki/UserAssignment.png)
+
 ### Enable Authentication
 Back in the Web Application, open **Application settings** and you will see some Variables. Click on "Show Values" to get the Values of the Variables.
 You can delete (or rename the value) **ASPNETCORE_ENVIRONMENT** as this Variable prevents authentication.
